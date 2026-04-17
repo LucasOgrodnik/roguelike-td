@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://c6ig66fr8xw8a"]
+
+[ext_resource type="Script" uid="uid://bd5fuura7bqkc" path="res://scripts/ui/HUD.gd" id="1_kw0id"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1676107110]
+script = ExtResource("1_kw0id")
+
+[node name="StatPanel" type="PanelContainer" parent="."]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 158.0
+offset_bottom = 88.0
+
+[node name="VBox" type="VBoxContainer" parent="StatPanel"]
+theme_override_constants/separation = 3
+
+[node name="GoldLabel" type="Label" parent="StatPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+
+[node name="HPLabel" type="Label" parent="StatPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+
+[node name="WaveLabel" type="Label" parent="StatPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+
+[node name="TowerButtons" type="HBoxContainer" parent="."]
+offset_left = 170.0
+offset_top = 8.0
+offset_right = 210.0
+offset_bottom = 48.0
+theme_override_constants/separation = 4
+
+[node name="ArcherHero" type="Button" parent="TowerButtons"]
+layout_mode = 2
+text = "Archer"
+
+[node name="MageHero" type="Button" parent="TowerButtons"]
+layout_mode = 2
+text = "Mage"
+
+[node name="WarriorHero" type="Button" parent="TowerButtons"]
+layout_mode = 2
+text = "Guerrier"

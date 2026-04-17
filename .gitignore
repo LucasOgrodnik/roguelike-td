@@ -1,0 +1,20 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/build/
+/export/
+/exports/
+*.translation
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.log
+
+# Local tooling / AI assistants
+.claude/
+.cursor/
+.aider*
+.mcp.json

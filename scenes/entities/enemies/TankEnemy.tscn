@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dqycrhr3kv56b"]
+
+[ext_resource type="Script" uid="uid://m36d6amktirw" path="res://scripts/enemies/TankEnemy.gd" id="1_vr5ua"]
+[ext_resource type="Texture2D" uid="uid://bohc8gadgr73u" path="res://assets/sprites/enemies/TankEnemy.png" id="2_404kg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_752cm"]
+radius = 6.0
+
+[node name="BasicEnemy" type="CharacterBody2D" unique_id=1468438878]
+script = ExtResource("1_vr5ua")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=135255939]
+texture = ExtResource("2_404kg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=970426914]
+shape = SubResource("CircleShape2D_752cm")

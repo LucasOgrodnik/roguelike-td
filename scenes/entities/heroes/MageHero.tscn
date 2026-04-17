@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://mag3h3ro00001"]
+
+[ext_resource type="Script" path="res://scripts/heroes/MageHero.gd" id="1_mage1"]
+[ext_resource type="Texture2D" uid="uid://dj7i5vch65ck5" path="res://assets/sprites/towers/SlowTower.png" id="2_mage1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mage1"]
+radius = 40.0
+
+[node name="MageHero" type="Node2D"]
+script = ExtResource("1_mage1")
+damage = 22
+range = 55.0
+fire_rate = 0.7
+cost = 100
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_mage1")
+modulate = Color(0.72, 0.5, 1.0, 1.0)
+
+[node name="DetectionArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea"]
+shape = SubResource("CircleShape2D_mage1")

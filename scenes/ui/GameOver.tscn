@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://krvcyrygyk41"]
+
+[ext_resource type="Script" uid="uid://ccqf6g3ppdx1c" path="res://scripts/ui/GameOver.gd" id="1_kp3qx"]
+
+[node name="GameOver" type="CanvasLayer" unique_id=1686508083]
+script = ExtResource("1_kp3qx")
+
+[node name="Overlay" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039, 0.039, 0.047, 0.88)
+
+[node name="CenterBox" type="CenterContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="CenterBox"]
+custom_minimum_size = Vector2(380, 0)
+
+[node name="VBox" type="VBoxContainer" parent="CenterBox/Panel"]
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="CenterBox/Panel/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 40
+
+[node name="TitleSep" type="HSeparator" parent="CenterBox/Panel/VBox"]
+layout_mode = 2
+
+[node name="WaveLabel" type="Label" parent="CenterBox/Panel/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 14
+
+[node name="Spacer" type="Control" parent="CenterBox/Panel/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 8)
+
+[node name="Buttons" type="VBoxContainer" parent="CenterBox/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="RestartButton" type="Button" parent="CenterBox/Panel/VBox/Buttons"]
+layout_mode = 2
+custom_minimum_size = Vector2(220, 44)
+text = "REJOUER"
+theme_override_font_sizes/font_size = 13
+
+[node name="MenuButton" type="Button" parent="CenterBox/Panel/VBox/Buttons"]
+layout_mode = 2
+custom_minimum_size = Vector2(220, 44)
+text = "MENU PRINCIPAL"
+theme_override_font_sizes/font_size = 13

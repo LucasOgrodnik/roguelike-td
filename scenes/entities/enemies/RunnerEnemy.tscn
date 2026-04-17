@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cuxn1qchqoumb"]
+
+[ext_resource type="Script" uid="uid://dwpmt075xh1tu" path="res://scripts/enemies/RunnerEnemy.gd" id="1_1rmpg"]
+[ext_resource type="Texture2D" uid="uid://dv7b3arwg0t5c" path="res://assets/sprites/enemies/RunnerEnemy.png" id="2_ebimb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_752cm"]
+radius = 6.0
+
+[node name="RunnerEnemy" type="CharacterBody2D" unique_id=1468438878]
+script = ExtResource("1_1rmpg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=135255939]
+texture = ExtResource("2_ebimb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=970426914]
+shape = SubResource("CircleShape2D_752cm")

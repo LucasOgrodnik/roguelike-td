@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://beouh16bs3711"]
+
+[ext_resource type="Script" uid="uid://dxjgncnrq8qib" path="res://scripts/ui/RewardScreen.gd" id="1_jclvm"]
+
+[node name="RewardScreen" type="CanvasLayer" unique_id=881391878]
+script = ExtResource("1_jclvm")
+
+[node name="Overlay" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.039, 0.039, 0.047, 0.88)
+
+[node name="CenterBox" type="CenterContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="CenterBox"]
+theme_override_constants/separation = 20
+
+[node name="Title" type="Label" parent="CenterBox/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+
+[node name="TitleSep" type="HSeparator" parent="CenterBox/VBox"]
+layout_mode = 2
+
+[node name="Cards" type="HBoxContainer" parent="CenterBox/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Card1" type="Button" parent="CenterBox/VBox/Cards"]
+process_mode = 3
+custom_minimum_size = Vector2(240, 130)
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="Card2" type="Button" parent="CenterBox/VBox/Cards"]
+process_mode = 3
+custom_minimum_size = Vector2(240, 130)
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="Card3" type="Button" parent="CenterBox/VBox/Cards"]
+process_mode = 3
+custom_minimum_size = Vector2(240, 130)
+layout_mode = 2
+autowrap_mode = 2

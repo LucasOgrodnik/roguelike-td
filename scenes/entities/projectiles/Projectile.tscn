@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c7y4yqux6p8p4"]
+
+[ext_resource type="Script" uid="uid://baldkpdx4hh0r" path="res://scripts/projectiles/Projectile.gd" id="1_75drf"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_75drf"]
+load_path = "res://.godot/imported/Projectile.png-be87f77939360a01b0d36bab9d868d26.ctex"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_uwln5"]
+radius = 2.0
+
+[node name="Projectile" type="Area2D" unique_id=729002814]
+script = ExtResource("1_75drf")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=332454399]
+texture = SubResource("CompressedTexture2D_75drf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=545779519]
+shape = SubResource("CircleShape2D_uwln5")

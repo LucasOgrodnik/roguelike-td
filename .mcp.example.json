@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "godot": {
+      "command": "node",
+      "args": ["<ABSOLUTE_PATH_TO>/godot-mcp/build/index.js"],
+      "env": {
+        "GODOT_PATH": "<ABSOLUTE_PATH_TO_GODOT_EXECUTABLE>",
+        "DEBUG": "true"
+      }
+    }
+  }
+}

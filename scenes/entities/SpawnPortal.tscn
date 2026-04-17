@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bd7i14gmyasd0"]
+
+[ext_resource type="Script" uid="uid://tbvn76xd2wwo" path="res://scripts/entities/SpawnPortal.gd" id="1_jy6kd"]
+[ext_resource type="Texture2D" uid="uid://c2nwxvse3bqv0" path="res://assets/sprites/Portals.png" id="2_oc7d1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oc7d1"]
+size = Vector2(32, 32)
+
+[node name="SpawnPortal" type="Node2D" unique_id=780482259]
+script = ExtResource("1_jy6kd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1975641578]
+texture = ExtResource("2_oc7d1")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1898309525]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1047795393]
+shape = SubResource("RectangleShape2D_oc7d1")
